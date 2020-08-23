@@ -10,8 +10,6 @@ Describes the currently supported grammar. In future this will need to show from
 
 `:date` adds the current date
 
-`:fontsize 16` sets the rendering font size to 16
-
 ## Messages
 
 `Client -> Server`
