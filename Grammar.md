@@ -1,5 +1,3 @@
-# Grammar
-
 Describes the currently supported grammar. In future this will need to show from which version a token is available.
 
 ## Header / Metadata
