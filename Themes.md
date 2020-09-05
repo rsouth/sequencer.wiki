@@ -1,3 +1,7 @@
+Current themes are document here with example diagrams.
+
+See ['Adding a New Theme'](https://github.com/rsouth/sequencer/wiki/Adding-a-New-Theme) for details of how to add a new theme.
+
 # Default theme
 
 `:theme Default`
